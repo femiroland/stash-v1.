@@ -1,36 +1,43 @@
-# STASH — Money, with intention.
+**STASH — Personal Finance Dashboard**
 
-STASH is a minimalist personal finance and investment dashboard concept. **All figures are simulated demo data.** It is not connected to any bank or brokerage account and offers no financial advice.
+A minimalist personal finance dashboard featuring an interactive financial interface and transaction-management workflows.
 
-**Front end only:** STASH is a static site with no backend, accounts, APIs or bank connections. A landing page at `/` states the purpose and opens the dashboard.
+**Live Demo**: https://stash-v1-sable.vercel.app
 
-## Features
-- Overview: net worth, 1W–ALL interactive chart, income/expense stats, allocation, activity summary, recent transactions
-- Portfolio: simulated stocks, ETFs, crypto and cash with search, sorting and filtering
-- Analytics: income vs expenses, spending trend and categories, net worth progression, holding returns, allocation
-- Transactions: search, type and date filters; add, edit, delete
-- Watchlist: add and remove simulated assets
-- Budget: create, edit and delete categories with progress bars
-- Settings: profile name, currency (USD, EUR, GBP, NGN at fixed demo rates), theme, reset demo data
-- Responsive layout with sidebar on desktop and bottom navigation on mobile
+**Overview**
 
-## Technologies
-HTML5, CSS3, vanilla JavaScript, Chart.js 4.4.1 (cdnjs), Inter (Google Fonts), LocalStorage.
+STASH is a frontend demonstration of a personal finance dashboard, designed around a clean interface, usability and interactive financial workflows.
 
-## Structure
-```
-index.html        markup and dialog
-css/styles.css    design tokens and styles
-js/config.js      currencies, categories, simulated holdings and market data
-js/app.js         state, views, charts, events
-vercel.json       static hosting config
-```
+**Features**
 
-## Run locally
-Open `index.html` in a browser, or serve the folder: `npx serve .` (an internet connection is needed for Chart.js and the font).
+* Minimalist personal finance dashboard.
+* Interactive financial interface.
+* Transaction-management workflows.
+* Responsive user interface.
+* Browser-based data persistence using LocalStorage.
 
-## Deploy to Vercel
-Push the folder to a Git repo and import it in Vercel with the "Other" framework preset, no build command and no output directory. Or run `npx vercel --prod` in this folder.
+**Demo Environment**
 
-## Demo-data disclaimer
-Balances, holdings, prices and transactions are generated locally for demonstration. Use Settings → Reset demo data to restore the defaults.
+STASH currently operates as a frontend demonstration.
+
+* Uses simulated data and browser LocalStorage.
+* Does not connect to a live banking service or financial institution.
+* Does not process real payments or bank transfers.
+
+**Built With**
+
+* HTML5
+* CSS3
+* JavaScript
+* LocalStorage
+* Vercel
+
+**Developer**
+
+**Femi Roland** — Frontend Developer
+
+**GitHub**: https://github.com/femiroland
+
+**X**: https://x.com/thefemiroland
+
+**LinkedIn**: https://www.linkedin.com/in/femiroland/
